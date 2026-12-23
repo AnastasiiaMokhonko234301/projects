@@ -4,7 +4,7 @@ An AI-powered agricultural solution for early detection and classification of po
 
 ![Python](https://img.shields.io/badge/Python-3.9-blue.svg)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.13-orange.svg)
-![Accuracy](https://img.shields.io/badge/Accuracy-95.3%25-success.svg)
+![Accuracy](https://img.shields.io/badge/Accuracy-83.5%25-success.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 
 ## 📋 Project Overview
@@ -23,7 +23,7 @@ Potato blight diseases cause significant economic losses in agriculture worldwid
 
 A computer vision system that:
 - ✅ Detects disease within seconds from smartphone photos
-- ✅ Achieves 95.3% accuracy (surpassing human expert performance)
+- ✅ Achieves 83.5% accuracy, close to the 84.3% of human experts
 - ✅ Provides treatment recommendations
 - ✅ Tracks plant health over time
 - ✅ Reduces crop losses by up to 40%
@@ -40,7 +40,7 @@ A computer vision system that:
 
 ### Key Metrics
 
-- **95.3% Classification Accuracy** (vs 84.3% human expert baseline)
+- **83.5% Classification Accuracy** (vs 84.3% human expert baseline)
 - **<50ms Inference Time** (mobile-ready)
 - **40% Reduction** in potential crop losses through early detection
 - **User Adoption Rate:** Validated through A/B testing and user studies
@@ -158,10 +158,10 @@ jupyter notebook Potato_Disease_Classification.ipynb
 
 | Iteration | Architecture | Test Accuracy | Key Features |
 |-----------|-------------|---------------|--------------|
-| V1 | Basic CNN | 75.2% | 2 Conv layers, simple architecture |
-| V2 | CNN + BatchNorm | 82.1% | Added batch normalization, data augmentation |
-| V3 | MobileNetV2 Transfer Learning | 92.4% | Pre-trained weights, frozen base |
-| **V4** | **Fine-tuned Transfer Learning** | **95.3%** | **Augmentation + transfer learning** |
+| V1 | Basic CNN | 81.3% | 2 Conv layers, simple architecture |
+| V2 | CNN + BatchNorm | 39.6% | Added batch normalization, data augmentation |
+| V3 | MobileNetV2 Transfer Learning | 84.6% | Pre-trained weights, frozen base |
+| **V4** | **Fine-tuned Transfer Learning** | **83.5%** | **Augmentation + transfer learning** |
 
 ### Final Model Architecture
 
@@ -193,26 +193,26 @@ Dense (3 units, Softmax)
 
 | Metric | Score |
 |--------|-------|
-| **Test Accuracy** | **95.3%** |
-| **Precision (weighted)** | 95.2% |
-| **Recall (weighted)** | 95.3% |
-| **F1-Score (weighted)** | 95.2% |
+| **Test Accuracy** | **83.5%** |
+| **Precision (weighted)** | 86.3% |
+| **Recall (weighted)** | 83.5% |
+| **F1-Score (weighted)** | 83.3% |
 
 ### Per-Class Performance
 
 | Class | Precision | Recall | F1-Score | Support |
 |-------|-----------|--------|----------|---------|
-| Early Blight | 0.94 | 0.96 | 0.95 | 152 |
-| Healthy | 0.97 | 0.95 | 0.96 | 153 |
-| Late Blight | 0.95 | 0.95 | 0.95 | 153 |
+| Early Blight | 0.75 | 0.97 | 0.85 | 34 |
+| Healthy | 0.84 | 0.84 | 0.84 | 25 |
+| Late Blight | 1.00 | 0.69 | 0.81 | 32 |
 
 ### Comparison to Baselines
 
 - **Random Guess:** 33.3%
 - **Human Expert:** 84.3%
-- **Our Model:** **95.3%** ✅
+- **Our Model:** **83.5%**
 
-**Improvement over human performance:** +11 percentage points
+**Difference from human experts:** -0.8 percentage points
 
 ## 🔍 Explainable AI (Grad-CAM)
 
@@ -414,7 +414,7 @@ jupyter notebook Potato_Disease_Classification.ipynb
 ### Expected Outputs
 
 - Training curves showing convergence
-- Confusion matrix with 95%+ accuracy
+- Confusion matrix with 83.5% accuracy
 - Grad-CAM visualizations
 - Saved model in `models/` directory
 

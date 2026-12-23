@@ -241,20 +241,20 @@ Production-ready Streamlit application for ANWB predicting street-level risk and
 ### 6. Potato Leaf Disease Classification
 **Deep Learning for Agricultural Disease Detection**
 
-Computer vision system using transfer learning to classify potato leaf diseases with 95.3% accuracy, surpassing human expert performance.
+Computer vision system using transfer learning to classify potato leaf diseases with 83.5% accuracy, close to human expert performance.
 
 **Tech Stack:** TensorFlow, Keras, MobileNetV2, OpenCV, Grad-CAM  
 **Domain:** Agricultural AI, Computer Vision, Explainable AI
 
 **Key Achievements:**
-- 🏆 **95.3% accuracy** (vs 84.3% human expert baseline)
+- 🏆 **83.5% accuracy** (vs 84.3% human expert baseline)
 - 🔬 **Grad-CAM visualization** for model interpretability
 - 📱 **Mobile-ready:** 24.7 MB model, <50ms inference
 - 🎨 **User-tested:** A/B testing + Figma prototyping
 
 **Technical Highlights:**
 - **Transfer Learning:** MobileNetV2 pre-trained on ImageNet
-- **4 Model Iterations:** Basic CNN → BatchNorm → Transfer Learning → Final (95.3%)
+- **4 Model Iterations:** Basic CNN → BatchNorm → Transfer Learning → Final (83.5%)
 - **Data Augmentation:** Rotation, flip, zoom, shear transformations
 - **Explainable AI:** Grad-CAM shows model focuses on disease lesions
 - **Fairness Analysis:** Addressed sampling, label, and measurement bias
@@ -397,7 +397,7 @@ Interactive dashboard analyzing global human trafficking patterns to support UN 
 ## 📊 Quantitative Achievements
 
 **Performance Metrics:**
-- 🏆 95.3% accuracy (Potato Disease - beat human baseline by 11%)
+- 🏆 83.5% accuracy (Potato Disease - close to the 84.3% human baseline)
 - 🏆 95%+ accuracy (Football Analytics - prediction models)
 - 🏆 >85% IoU (Root Segmentation - research-grade)
 - 🏆 63% accuracy (French NLP - 7-class problem)
